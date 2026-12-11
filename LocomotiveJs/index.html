@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- To use Locomotive we have to create a div in body and that div should not have any width or height -->
+    <div id="main" data-scroll-container>
+        <div id="page1" data-scroll-section></div>
+        <div id="page2" data-scroll-section>
+            <div class="box" data-scroll></div>
+            <div class="box" data-scroll data-scroll-speed="5"></div>
+            <div class="box" data-scroll></div>
+        </div>
+        <div id="page3" data-scroll-section></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

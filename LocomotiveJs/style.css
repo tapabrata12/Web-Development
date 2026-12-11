@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+}
+
+/* We have give width and height in vh as main I will not give any kind of width or height */
+#page1 {
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+
+#page2 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(48, 83, 79);
+}
+
+#page3 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(58, 6, 6);
+}
+
+.box {
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    border-radius: 20px;
+}
