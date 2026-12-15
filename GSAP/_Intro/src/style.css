@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+
+
+#box1,
+#box2,
+#box3,
+#box4,
+#box5,
+#box6 {
+  position: relative;
+  transform: translate(50%, 50%);
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
