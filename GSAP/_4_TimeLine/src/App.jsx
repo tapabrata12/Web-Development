@@ -3,23 +3,33 @@ import gsap from "gsap";
 
 const App = () => {
 
-  useGSAP(() => {
-    gsap.fromTo("#blue-box", {
-      x: 500,
-      repeat: -1,
-      rotate: 0
-    }, {
-      x: 1000,
-      y: 200,
-      rotate: 0,
-      borderRadius: "50%",
-      ease: "bounce.out",
-      yoyo: true,
-      duration: 3,
-      repeat: -1
+  const timeLine = gsap.timeline({
+    repeat: -1,
+    repeatDelay: 3,
+    // yoyo: true
+  });
 
+  useGSAP(() => {
+
+    timeLine.to("#blue-box", {
+      x: 1000,
+      backgroundColor: "#FFDF00",
+      duration: 5,
+      ease: "power1.out"
     });
+
+    timeLine.to("#blue-box", {
+      x: -100,
+      backgroundColor: "black",
+      duration: 5,
+      ease: "power1.out"
+    });
+
+
   }, []);
+
+
+
   return (
     <div className="w-full h-full">
 
